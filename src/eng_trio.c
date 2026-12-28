@@ -350,6 +350,8 @@ static const preset_t TRIO_PRESETS[] = {
     {"SYNC LEAD", {9, 9, 0, 0, 0, 82, 30, 64}, {2, 70, 100, 40}, 18, 1, FX(0, 10, 40, 25), PAT(4)},
     {"RING BELL", {13, 0, 18, 6, 1, 96, 30, 64}, {0, 92, 0, 80}, 0, 0, FX(0, 20, 35, 55), PAT(7)},
     {"CHIP CHOIR", {1, 0, 12, 7, 1, 62, 95, 40}, {70, 90, 110, 85}, 30, 0, FX(0, 50, 20, 65), PAT(5)},
+    /* GEXEX FOG-1 pad (appended) */
+    {"GX FIFTHS", {4, 7, 12, 10, 0, 56, 20, 64}, {105, 90, 115, 110}, 0, 0, FX(0, 60, 30, 115), PAT(5)},
 };
 
 static const engine_t ENG_TRIO = {
